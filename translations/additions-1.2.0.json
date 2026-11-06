@@ -1,0 +1,3411 @@
+{
+  "+Gfygx": [
+    {
+      "type": 0,
+      "value": "Экспорт сессии сохранён."
+    }
+  ],
+  "+RQCvl": [
+    {
+      "type": 0,
+      "value": "Закрыть поле сообщения"
+    }
+  ],
+  "+SAZVv": [
+    {
+      "type": 0,
+      "value": "Создание архива…"
+    }
+  ],
+  "+jyyx0": [
+    {
+      "type": 0,
+      "value": "Расположение: "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    }
+  ],
+  "+pwUpZ": [
+    {
+      "type": 0,
+      "value": "Подключённые аккаунты"
+    }
+  ],
+  "/Gkzil": [
+    {
+      "type": 0,
+      "value": "Команда выполняется"
+    }
+  ],
+  "/iXqi6": [
+    {
+      "type": 0,
+      "value": "Показывать этот MCP агенту только после упоминания через @."
+    }
+  ],
+  "/zknIK": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 5,
+          "value": "phase",
+          "options": {
+            "request": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Обновление"
+                }
+              ]
+            },
+            "failure": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Не удалось обновить"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Обновлено"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " списка в «Напоминаниях» Apple"
+    }
+  ],
+  "08D4bz": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 5,
+          "value": "phase",
+          "options": {
+            "request": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Получение списка"
+                }
+              ]
+            },
+            "failure": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Не удалось получить список"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Получен список"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " подключений Календаря Apple"
+    }
+  ],
+  "0t5pOj": [
+    {
+      "type": 0,
+      "value": "Сведения о подключении"
+    }
+  ],
+  "1/YFu0": [
+    {
+      "type": 0,
+      "value": "Для Календаря Apple нужен Mac с процессором Apple silicon и macOS 14 или новее."
+    }
+  ],
+  "19pRky": [
+    {
+      "type": 0,
+      "value": "QR-код для входа в Bionic на iPhone или iPad"
+    }
+  ],
+  "1d1Xl9": [
+    {
+      "type": 0,
+      "value": "День недели: "
+    },
+    {
+      "type": 5,
+      "value": "day",
+      "options": {
+        "1": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Воскресенье"
+            }
+          ]
+        },
+        "2": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Понедельник"
+            }
+          ]
+        },
+        "3": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Вторник"
+            }
+          ]
+        },
+        "4": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Среда"
+            }
+          ]
+        },
+        "5": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Четверг"
+            }
+          ]
+        },
+        "6": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Пятница"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Суббота"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": 5,
+      "value": "week",
+      "options": {
+        "0": {
+          "value": []
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": " (неделя "
+            },
+            {
+              "type": 2,
+              "value": "week",
+              "style": null
+            },
+            {
+              "type": 0,
+              "value": " в периоде; отрицательные значения отсчитываются с конца)"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "1jYwDo": [
+    {
+      "type": 0,
+      "value": "Заголовок: "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    }
+  ],
+  "204Is/": [
+    {
+      "type": 0,
+      "value": "Исходное содержимое не изменено."
+    }
+  ],
+  "27THl1": [
+    {
+      "type": 0,
+      "value": "Нет уведомлений"
+    }
+  ],
+  "2SZhZH": [
+    {
+      "type": 0,
+      "value": "Выбери приложения для подключения."
+    }
+  ],
+  "2lWDBI": [
+    {
+      "type": 0,
+      "value": "Заметки: "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    }
+  ],
+  "2n3dHr": [
+    {
+      "type": 0,
+      "value": "Продолжай, только если ты самостоятельно отсканировал QR-код."
+    }
+  ],
+  "2yFvgp": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 5,
+          "value": "phase",
+          "options": {
+            "request": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Получение списка"
+                }
+              ]
+            },
+            "failure": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Не удалось получить список"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Получен список"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " календарей в Календаре Apple"
+    }
+  ],
+  "2yxZBl": [
+    {
+      "type": 0,
+      "value": "Разреши «Bionic Desktop Control» читать и изменять календари на этом Mac."
+    }
+  ],
+  "39ohqD": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 5,
+          "value": "phase",
+          "options": {
+            "request": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Обновление"
+                }
+              ]
+            },
+            "failure": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Не удалось обновить"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Обновлено"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " события Календаря Apple"
+    }
+  ],
+  "3ThUsD": [
+    {
+      "type": 0,
+      "value": "Свернуть сведения: "
+    },
+    {
+      "type": 1,
+      "value": "accountName"
+    }
+  ],
+  "3yj9JQ": [
+    {
+      "type": 0,
+      "value": "Дни месяца: "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    },
+    {
+      "type": 0,
+      "value": " (отрицательные значения отсчитываются с конца)"
+    }
+  ],
+  "3yqV4K": [
+    {
+      "type": 8,
+      "value": "strong",
+      "children": [
+        {
+          "type": 0,
+          "value": "При использовании облачной модели:"
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " Содержимое подключённых приложений, включённое в переписку, передаётся поставщику модели."
+    }
+  ],
+  "4WHxj+": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 5,
+          "value": "phase",
+          "options": {
+            "request": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Получение списка"
+                }
+              ]
+            },
+            "failure": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Не удалось получить список"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Получен список"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " подключений «Напоминаний» Apple"
+    }
+  ],
+  "4bdLds": [
+    {
+      "type": 0,
+      "value": "Завершить после "
+    },
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " повтора"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " повторов"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
+  "4niiz6": [
+    {
+      "type": 0,
+      "value": "Поиск и чтение сообщений, переписок и контактных данных."
+    }
+  ],
+  "5jwb1R": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 5,
+          "value": "phase",
+          "options": {
+            "request": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Создание"
+                }
+              ]
+            },
+            "failure": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Не удалось создать"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Создано"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " напоминания в «Напоминаниях» Apple"
+    }
+  ],
+  "63zjZm": [
+    {
+      "type": 6,
+      "value": "sessions",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " сессия"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " сессий"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    },
+    {
+      "type": 0,
+      "value": " · "
+    },
+    {
+      "type": 6,
+      "value": "entries",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " запись"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " записей"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
+  "7/E1YN": [
+    {
+      "type": 0,
+      "value": "Для «Напоминаний» Apple нужна внутренняя сборка Bionic на Mac с процессором Apple silicon и macOS 14 или новее."
+    }
+  ],
+  "7/heOk": [
+    {
+      "type": 0,
+      "value": "Подключить аккаунт"
+    }
+  ],
+  "7F8lHd": [
+    {
+      "type": 0,
+      "value": "Сервер недоступен"
+    }
+  ],
+  "7SgyaA": [
+    {
+      "type": 0,
+      "value": "Поиск информации в документах команды"
+    }
+  ],
+  "7V3jc7": [
+    {
+      "type": 0,
+      "value": "Также можно зарегистрировать собственное OAuth-приложение у поставщика и настроить MCP-сервер для его использования."
+    }
+  ],
+  "7mfrp8": [
+    {
+      "type": 0,
+      "value": "Доступные подключения"
+    }
+  ],
+  "7z6CRn": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 5,
+          "value": "phase",
+          "options": {
+            "request": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Чтение"
+                }
+              ]
+            },
+            "failure": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Не удалось прочитать"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Прочитано"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " событий Календаря Apple"
+    }
+  ],
+  "8QOfI4": [
+    {
+      "type": 2,
+      "value": "count",
+      "style": null
+    },
+    {
+      "type": 0,
+      "value": " неактивных"
+    }
+  ],
+  "8WtyrD": [
+    {
+      "type": 0,
+      "value": "Испанский"
+    }
+  ],
+  "91HARi": [
+    {
+      "type": 0,
+      "value": "Сохранить название"
+    }
+  ],
+  "9vtoUi": [
+    {
+      "type": 0,
+      "value": "Текущий вход в Bionic сохранится. В LM Studio будет выполнен выход; после обновления можно войти снова. Полностью закрой LM Studio (или останови llmster), затем нажми «Продолжить». После обновления оба приложения смогут работать одновременно."
+    }
+  ],
+  "A4UTjl": [
+    {
+      "type": 0,
+      "value": "Португальский"
+    }
+  ],
+  "ARLKMi": [
+    {
+      "type": 0,
+      "value": "Подключи всё необходимое."
+    }
+  ],
+  "BG7BZB": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 0,
+          "value": "Предлагаемые изменения"
+        }
+      ]
+    }
+  ],
+  "BQBOhg": [
+    {
+      "type": 1,
+      "value": "item"
+    }
+  ],
+  "BSFFbV": [
+    {
+      "type": 0,
+      "value": "Восстановить отменённое сообщение"
+    }
+  ],
+  "Ba1WNg": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 5,
+          "value": "phase",
+          "options": {
+            "request": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Создание"
+                }
+              ]
+            },
+            "failure": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Не удалось создать"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Создано"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " списка в «Напоминаниях» Apple"
+    }
+  ],
+  "CFuS3U": [
+    {
+      "type": 0,
+      "value": "Повторять до: "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    }
+  ],
+  "CY4p2H": [
+    {
+      "type": 0,
+      "value": "Дни года: "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    },
+    {
+      "type": 0,
+      "value": " (отрицательные значения отсчитываются с конца)"
+    }
+  ],
+  "ClH9+F": [
+    {
+      "type": 0,
+      "value": "Приоритет: "
+    },
+    {
+      "type": 5,
+      "value": "priority",
+      "options": {
+        "none": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Нет"
+            }
+          ]
+        },
+        "high": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Высокий"
+            }
+          ]
+        },
+        "medium": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Средний"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Низкий"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "D0Cf0w": [
+    {
+      "type": 0,
+      "value": "Не удалось переподключить MCP-сервер"
+    }
+  ],
+  "DfYais": [
+    {
+      "type": 0,
+      "value": "Не удалось восстановить сообщение"
+    }
+  ],
+  "EWjLlv": [
+    {
+      "type": 0,
+      "value": "Разрешить доступ к календарям"
+    }
+  ],
+  "ElT9gC": [
+    {
+      "type": 0,
+      "value": "Недели года: "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    },
+    {
+      "type": 0,
+      "value": " (отрицательные значения отсчитываются с конца)"
+    }
+  ],
+  "F3l7xL": [
+    {
+      "type": 0,
+      "value": "Добавить аккаунт"
+    }
+  ],
+  "FcKP3B": [
+    {
+      "type": 0,
+      "value": "Не удалось экспортировать сессию"
+    }
+  ],
+  "Fphgs+": [
+    {
+      "type": 0,
+      "value": "Зачем нужно входить в аккаунт?"
+    }
+  ],
+  "Fpq4VL": [
+    {
+      "type": 0,
+      "value": "Нет уведомлений по времени"
+    }
+  ],
+  "G6RUV2": [
+    {
+      "type": 0,
+      "value": "Завершение экспорта…"
+    }
+  ],
+  "GAo22+": [
+    {
+      "type": 0,
+      "value": "Некоторые вложения скопированы как текст"
+    }
+  ],
+  "GHwkMU": [
+    {
+      "type": 5,
+      "value": "zone",
+      "options": {
+        "floating": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Местное время · Без часового пояса"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Часовой пояс: "
+            },
+            {
+              "type": 1,
+              "value": "zone"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "GbA+YT": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 5,
+          "value": "phase",
+          "options": {
+            "request": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Чтение"
+                }
+              ]
+            },
+            "failure": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Не удалось прочитать"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Прочитано"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " напоминаний в «Напоминаниях» Apple"
+    }
+  ],
+  "GdMDVJ": [
+    {
+      "type": 0,
+      "value": "Доступ к файлам и документам"
+    }
+  ],
+  "H+hAIr": [
+    {
+      "type": 0,
+      "value": "Всегда разрешать создание событий через это подключение Календаря Apple в текущей сессии"
+    }
+  ],
+  "HhvgsO": [
+    {
+      "type": 5,
+      "value": "timing",
+      "options": {
+        "allDay": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Весь день · Дата окончания не включается"
+            }
+          ]
+        },
+        "floating": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Местное время · Показано со смещением UTC устройства сессии"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Часовой пояс: "
+            },
+            {
+              "type": 1,
+              "value": "zone"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "HrsnO3": [
+    {
+      "type": 0,
+      "value": "Работай с почтой, документами и файлами там, где они хранятся. Узнай, "
+    },
+    {
+      "type": 8,
+      "value": "link",
+      "children": [
+        {
+          "type": 0,
+          "value": "как это работает"
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": "."
+    }
+  ],
+  "I4upbp": [
+    {
+      "type": 0,
+      "value": "через LM Studio"
+    }
+  ],
+  "IXgBba": [
+    {
+      "type": 0,
+      "value": "Поиск и использование файлов и документов"
+    }
+  ],
+  "IqJB+k": [
+    {
+      "type": 0,
+      "value": "Доступ к спискам напоминаний из аккаунтов, настроенных на этом Mac."
+    }
+  ],
+  "JFpAD+": [
+    {
+      "type": 0,
+      "value": "Нет подключённых аккаунтов."
+    }
+  ],
+  "JNdvhE": [
+    {
+      "type": 0,
+      "value": "Во входе отказано."
+    }
+  ],
+  "Jb+5Pz": [
+    {
+      "type": 0,
+      "value": "Для Календаря Apple нужна внутренняя сборка Bionic на Mac с процессором Apple silicon и macOS 14 или новее."
+    }
+  ],
+  "JdTOXE": [
+    {
+      "type": 0,
+      "value": "Код не совпал или QR-код был отсканирован несколько раз."
+    }
+  ],
+  "JeBGT+": [
+    {
+      "type": 0,
+      "value": "Разрешить доступ к напоминаниям"
+    }
+  ],
+  "KfPlDM": [
+    {
+      "type": 0,
+      "value": "Просто попроси Bionic"
+    }
+  ],
+  "Kl1WVv": [
+    {
+      "type": 0,
+      "value": "Управляй разрешениями и отключай аккаунты в «Настройки → Подключения»."
+    }
+  ],
+  "L/Jxfk": [
+    {
+      "type": 0,
+      "value": "Создание списков и напоминаний"
+    }
+  ],
+  "L11wCQ": [
+    {
+      "type": 0,
+      "value": "Не удалось вставить вложения"
+    }
+  ],
+  "L8zY0q": [
+    {
+      "type": 0,
+      "value": "Голосовой ввод"
+    }
+  ],
+  "LiREqL": [
+    {
+      "type": 0,
+      "value": "Изменить название: "
+    },
+    {
+      "type": 1,
+      "value": "accountName"
+    }
+  ],
+  "M+pF49": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 5,
+          "value": "phase",
+          "options": {
+            "request": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Чтение"
+                }
+              ]
+            },
+            "failure": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Не удалось прочитать"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Прочитано"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " сведений о напоминании в «Напоминаниях» Apple"
+    }
+  ],
+  "M1fJAb": [
+    {
+      "type": 0,
+      "value": "Открыть в терминале"
+    }
+  ],
+  "MSfvPD": [
+    {
+      "type": 0,
+      "value": "Для облачных приложений войди в LM Studio, выбери приложение и разреши Bionic доступ к аккаунту. Локальные подключения используют системные разрешения и не требуют аккаунта LM Studio."
+    }
+  ],
+  "MnYtCx": [
+    {
+      "type": 0,
+      "value": "Экспорт для отладки"
+    }
+  ],
+  "Mw8IVX": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 0,
+          "value": "Не удалось загрузить"
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " вложения"
+    }
+  ],
+  "NI7LH7": [
+    {
+      "type": 0,
+      "value": "Отменить изменение названия"
+    }
+  ],
+  "O2RoQv": [
+    {
+      "type": 0,
+      "value": "Уведомление: "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    }
+  ],
+  "OOmXWg": [
+    {
+      "type": 0,
+      "value": "Отправка новых сообщений, ответов и пересылка писем из твоего аккаунта."
+    }
+  ],
+  "OpAYvc": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 0,
+          "value": "Выполнено"
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "command"
+    },
+    {
+      "type": 8,
+      "value": "outcome",
+      "children": [
+        {
+          "type": 0,
+          "value": " — Код завершения "
+        },
+        {
+          "type": 2,
+          "value": "exitCode",
+          "style": null
+        }
+      ]
+    }
+  ],
+  "PGdkYY": [
+    {
+      "type": 0,
+      "value": "Копирование вложений…"
+    }
+  ],
+  "PeoQ1C": [
+    {
+      "type": 0,
+      "value": "Не удалось войти"
+    }
+  ],
+  "PqszEh": [
+    {
+      "type": 0,
+      "value": "Завершить в браузере"
+    }
+  ],
+  "PrQcKN": [
+    {
+      "type": 0,
+      "value": "Завершить вход в браузере"
+    }
+  ],
+  "Qa0gmc": [
+    {
+      "type": 0,
+      "value": "Открыть настройки доступа к календарям"
+    }
+  ],
+  "QvV8vT": [
+    {
+      "type": 0,
+      "value": "Повтор: каждые "
+    },
+    {
+      "type": 5,
+      "value": "frequency",
+      "options": {
+        "daily": {
+          "value": [
+            {
+              "type": 6,
+              "value": "interval",
+              "options": {
+                "one": {
+                  "value": [
+                    {
+                      "type": 0,
+                      "value": "сутки"
+                    }
+                  ]
+                },
+                "other": {
+                  "value": [
+                    {
+                      "type": 7
+                    },
+                    {
+                      "type": 0,
+                      "value": " суток"
+                    }
+                  ]
+                }
+              },
+              "offset": 0,
+              "pluralType": "cardinal"
+            }
+          ]
+        },
+        "weekly": {
+          "value": [
+            {
+              "type": 6,
+              "value": "interval",
+              "options": {
+                "one": {
+                  "value": [
+                    {
+                      "type": 0,
+                      "value": "неделю"
+                    }
+                  ]
+                },
+                "other": {
+                  "value": [
+                    {
+                      "type": 7
+                    },
+                    {
+                      "type": 0,
+                      "value": " недель"
+                    }
+                  ]
+                }
+              },
+              "offset": 0,
+              "pluralType": "cardinal"
+            }
+          ]
+        },
+        "monthly": {
+          "value": [
+            {
+              "type": 6,
+              "value": "interval",
+              "options": {
+                "one": {
+                  "value": [
+                    {
+                      "type": 0,
+                      "value": "месяц"
+                    }
+                  ]
+                },
+                "other": {
+                  "value": [
+                    {
+                      "type": 7
+                    },
+                    {
+                      "type": 0,
+                      "value": " месяцев"
+                    }
+                  ]
+                }
+              },
+              "offset": 0,
+              "pluralType": "cardinal"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 6,
+              "value": "interval",
+              "options": {
+                "one": {
+                  "value": [
+                    {
+                      "type": 0,
+                      "value": "год"
+                    }
+                  ]
+                },
+                "other": {
+                  "value": [
+                    {
+                      "type": 7
+                    },
+                    {
+                      "type": 0,
+                      "value": " лет"
+                    }
+                  ]
+                }
+              },
+              "offset": 0,
+              "pluralType": "cardinal"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "R61YxM": [
+    {
+      "type": 0,
+      "value": "Разрешить Bionic "
+    },
+    {
+      "type": 5,
+      "value": "operation",
+      "options": {
+        "createEvent": {
+          "value": [
+            {
+              "type": 0,
+              "value": "создать событие"
+            }
+          ]
+        },
+        "updateEvent": {
+          "value": [
+            {
+              "type": 0,
+              "value": "изменить этот повтор события"
+            }
+          ]
+        },
+        "deleteEvent": {
+          "value": [
+            {
+              "type": 0,
+              "value": "удалить этот повтор события"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "читать календари и события"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": 0,
+      "value": " в "
+    },
+    {
+      "type": 1,
+      "value": "account"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "R6T9j5": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 0,
+          "value": "Пропущено"
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "command"
+    },
+    {
+      "type": 8,
+      "value": "outcome",
+      "children": [
+        {
+          "type": 0,
+          "value": " — Доступ к оболочке отключён"
+        }
+      ]
+    }
+  ],
+  "R8vCt1": [
+    {
+      "type": 0,
+      "value": "Создание событий"
+    }
+  ],
+  "RZd7h9": [
+    {
+      "type": 5,
+      "value": "phase",
+      "options": {
+        "request": {
+          "value": [
+            {
+              "type": 8,
+              "value": "highlighted",
+              "children": [
+                {
+                  "type": 0,
+                  "value": "Подключение"
+                }
+              ]
+            },
+            {
+              "type": 0,
+              "value": " к «Напоминаниям» Apple"
+            }
+          ]
+        },
+        "failure": {
+          "value": [
+            {
+              "type": 8,
+              "value": "highlighted",
+              "children": [
+                {
+                  "type": 0,
+                  "value": "Не удалось подключиться"
+                }
+              ]
+            },
+            {
+              "type": 0,
+              "value": " к «Напоминаниям» Apple"
+            }
+          ]
+        },
+        "skipped": {
+          "value": [
+            {
+              "type": 8,
+              "value": "highlighted",
+              "children": [
+                {
+                  "type": 0,
+                  "value": "Подключение к «Напоминаниям» Apple не установлено"
+                }
+              ]
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 8,
+              "value": "highlighted",
+              "children": [
+                {
+                  "type": 0,
+                  "value": "Подключено"
+                }
+              ]
+            },
+            {
+              "type": 0,
+              "value": " к «Напоминаниям» Apple"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "RZhpWW": [
+    {
+      "type": 0,
+      "value": "Завершить обновление Bionic"
+    }
+  ],
+  "RvBZsP": [
+    {
+      "type": 0,
+      "value": "Срок: "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    }
+  ],
+  "SJh8SI": [
+    {
+      "type": 0,
+      "value": "Подходящие повторы в каждом периоде: "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    },
+    {
+      "type": 0,
+      "value": " (отрицательные значения отсчитываются с конца)"
+    }
+  ],
+  "STxUXR": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 0,
+          "value": "Пропущено"
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "command"
+    },
+    {
+      "type": 8,
+      "value": "outcome",
+      "children": [
+        {
+          "type": 0,
+          "value": " — Пользователь отклонил"
+        }
+      ]
+    }
+  ],
+  "Sc//9z": [
+    {
+      "type": 0,
+      "value": "Развернуть сведения: "
+    },
+    {
+      "type": 1,
+      "value": "accountName"
+    }
+  ],
+  "TNYpUA": [
+    {
+      "type": 0,
+      "value": "Введи код на "
+    },
+    {
+      "type": 1,
+      "value": "deviceName"
+    }
+  ],
+  "TPRQYC": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 1,
+          "value": "title"
+        }
+      ]
+    }
+  ],
+  "TRaA+3": [
+    {
+      "type": 0,
+      "value": "Изменение и удаление списков и напоминаний"
+    }
+  ],
+  "TZ9AtJ": [
+    {
+      "type": 0,
+      "value": "Управление "
+    },
+    {
+      "type": 1,
+      "value": "service"
+    },
+    {
+      "type": 0,
+      "value": " подключениями"
+    }
+  ],
+  "TuXHQu": [
+    {
+      "type": 0,
+      "value": "Как работают подключения"
+    }
+  ],
+  "U/NPbq": [
+    {
+      "type": 0,
+      "value": "Немецкий"
+    }
+  ],
+  "UUOTXp": [
+    {
+      "type": 0,
+      "value": "Подключись повторно, чтобы восстановить доступ."
+    }
+  ],
+  "UvZ03m": [
+    {
+      "type": 0,
+      "value": "Завершить авторизацию в браузере"
+    }
+  ],
+  "VNSBwu": [
+    {
+      "type": 0,
+      "value": "Чтение аккаунтов, списков и напоминаний"
+    }
+  ],
+  "Vztnej": [
+    {
+      "type": 0,
+      "value": "Введи код на своём устройстве"
+    }
+  ],
+  "WCaf5C": [
+    {
+      "type": 0,
+      "value": "Разрешить"
+    }
+  ],
+  "WSecO5": [
+    {
+      "type": 0,
+      "value": "Войди, чтобы подключить облачные приложения"
+    }
+  ],
+  "WkrNSk": [
+    {
+      "type": 0,
+      "value": "Английский"
+    }
+  ],
+  "XWf/39": [
+    {
+      "type": 0,
+      "value": "Напоминания Apple"
+    }
+  ],
+  "Y8QFZ8": [
+    {
+      "type": 0,
+      "value": "Управление агентами Bionic на мобильных устройствах"
+    }
+  ],
+  "YjKwQ/": [
+    {
+      "type": 0,
+      "value": "Модель: "
+    },
+    {
+      "type": 1,
+      "value": "modelName"
+    },
+    {
+      "type": 0,
+      "value": " · "
+    },
+    {
+      "type": 1,
+      "value": "deviceName"
+    }
+  ],
+  "YzAXaM": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 5,
+          "value": "phase",
+          "options": {
+            "request": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Чтение"
+                }
+              ]
+            },
+            "failure": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Не удалось прочитать"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Прочитано"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " сведений о событии Календаря Apple"
+    }
+  ],
+  "Z0TmBc": [
+    {
+      "type": 0,
+      "value": "Уведомление: "
+    },
+    {
+      "type": 5,
+      "value": "seconds",
+      "options": {
+        "0": {
+          "value": [
+            {
+              "type": 0,
+              "value": "В момент начала"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 2,
+              "value": "amount",
+              "style": null
+            },
+            {
+              "type": 0,
+              "value": " "
+            },
+            {
+              "type": 5,
+              "value": "unit",
+              "options": {
+                "day": {
+                  "value": [
+                    {
+                      "type": 6,
+                      "value": "amount",
+                      "options": {
+                        "one": {
+                          "value": [
+                            {
+                              "type": 0,
+                              "value": "сутки"
+                            }
+                          ]
+                        },
+                        "other": {
+                          "value": [
+                            {
+                              "type": 0,
+                              "value": "дней"
+                            }
+                          ]
+                        }
+                      },
+                      "offset": 0,
+                      "pluralType": "cardinal"
+                    }
+                  ]
+                },
+                "hour": {
+                  "value": [
+                    {
+                      "type": 6,
+                      "value": "amount",
+                      "options": {
+                        "one": {
+                          "value": [
+                            {
+                              "type": 0,
+                              "value": "час"
+                            }
+                          ]
+                        },
+                        "other": {
+                          "value": [
+                            {
+                              "type": 0,
+                              "value": "часов"
+                            }
+                          ]
+                        }
+                      },
+                      "offset": 0,
+                      "pluralType": "cardinal"
+                    }
+                  ]
+                },
+                "minute": {
+                  "value": [
+                    {
+                      "type": 6,
+                      "value": "amount",
+                      "options": {
+                        "one": {
+                          "value": [
+                            {
+                              "type": 0,
+                              "value": "минуту"
+                            }
+                          ]
+                        },
+                        "other": {
+                          "value": [
+                            {
+                              "type": 0,
+                              "value": "минут"
+                            }
+                          ]
+                        }
+                      },
+                      "offset": 0,
+                      "pluralType": "cardinal"
+                    }
+                  ]
+                },
+                "other": {
+                  "value": [
+                    {
+                      "type": 6,
+                      "value": "amount",
+                      "options": {
+                        "one": {
+                          "value": [
+                            {
+                              "type": 0,
+                              "value": "секунду"
+                            }
+                          ]
+                        },
+                        "other": {
+                          "value": [
+                            {
+                              "type": 0,
+                              "value": "секунд"
+                            }
+                          ]
+                        }
+                      },
+                      "offset": 0,
+                      "pluralType": "cardinal"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": 0,
+              "value": " "
+            },
+            {
+              "type": 5,
+              "value": "direction",
+              "options": {
+                "before": {
+                  "value": [
+                    {
+                      "type": 0,
+                      "value": "до начала"
+                    }
+                  ]
+                },
+                "other": {
+                  "value": [
+                    {
+                      "type": 0,
+                      "value": "после начала"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "Z1GUaZ": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 0,
+          "value": "Загружено"
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " вложения"
+    }
+  ],
+  "ZZYchJ": [
+    {
+      "type": 0,
+      "value": "Используется для нормализации чисел и дат перед озвучиванием."
+    }
+  ],
+  "a/OP0x": [
+    {
+      "type": 0,
+      "value": "Не удалось скопировать вложения"
+    }
+  ],
+  "aDxExz": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 0,
+          "value": "Пропущено"
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "command"
+    },
+    {
+      "type": 8,
+      "value": "outcome",
+      "children": [
+        {
+          "type": 0,
+          "value": " — Автоматическая проверка обнаружила проблему"
+        }
+      ]
+    }
+  ],
+  "aEi1vH": [
+    {
+      "type": 0,
+      "value": "Создание, изменение и удаление черновиков писем без отправки."
+    }
+  ],
+  "ajTFZP": [
+    {
+      "type": 0,
+      "value": "Всегда разрешать создание списков и напоминаний через это подключение «Напоминаний» Apple в текущей сессии"
+    }
+  ],
+  "b5QrvA": [
+    {
+      "type": 0,
+      "value": "Чтение календарей и событий"
+    }
+  ],
+  "bUnk0U": [
+    {
+      "type": 0,
+      "value": "Экспорт сессии"
+    }
+  ],
+  "bW7B87": [
+    {
+      "type": 0,
+      "value": "Новое"
+    }
+  ],
+  "biXk61": [
+    {
+      "type": 0,
+      "value": "Шаг "
+    },
+    {
+      "type": 1,
+      "value": "step"
+    },
+    {
+      "type": 0,
+      "value": " из 4"
+    }
+  ],
+  "bp8kA2": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 0,
+          "value": "Пропущено"
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "command"
+    },
+    {
+      "type": 8,
+      "value": "outcome",
+      "children": [
+        {
+          "type": 0,
+          "value": " — Заблокировано из-за слишком разрушительного действия"
+        }
+      ]
+    }
+  ],
+  "d3VvAs": [
+    {
+      "type": 0,
+      "value": "Экспорт завершён"
+    }
+  ],
+  "d6tCFr": [
+    {
+      "type": 0,
+      "value": "Сохранение названия…"
+    }
+  ],
+  "dCmbh5": [
+    {
+      "type": 0,
+      "value": "Будет удалено всё повторяющееся напоминание, а не отдельный повтор."
+    }
+  ],
+  "dKK8L2": [
+    {
+      "type": 0,
+      "value": "Начало: "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    }
+  ],
+  "dNvrpb": [
+    {
+      "type": 0,
+      "value": "Сообщение отменено"
+    }
+  ],
+  "dgkf4j": [
+    {
+      "type": 0,
+      "value": "Статус: "
+    },
+    {
+      "type": 5,
+      "value": "completed",
+      "options": {
+        "yes": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Выполнено"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Не выполнено"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "dwSi5o": [
+    {
+      "type": 1,
+      "value": "status"
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 2,
+      "value": "percentage",
+      "style": null
+    },
+    {
+      "type": 0,
+      "value": "%"
+    }
+  ],
+  "dzOzRs": [
+    {
+      "type": 0,
+      "value": "Попроси Bionic найти файлы, разобрать почту или проверить расписание."
+    }
+  ],
+  "e1krG/": [
+    {
+      "type": 0,
+      "value": "Bionic отправляет запросы к сервисам прямо с твоего устройства в каждое подключённое приложение. Сервер LM Studio не передаёт эти запросы и не получает ответы на них."
+    }
+  ],
+  "e5NulX": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 5,
+          "value": "phase",
+          "options": {
+            "request": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Получение списка"
+                }
+              ]
+            },
+            "failure": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Не удалось получить список"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Получен список"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " списков в «Напоминаниях» Apple"
+    }
+  ],
+  "eBYHrF": [
+    {
+      "type": 0,
+      "value": "В буфере обмена нет полных данных вложений."
+    }
+  ],
+  "eV25sX": [
+    {
+      "type": 0,
+      "value": "Не удалось объединить этот черновик"
+    }
+  ],
+  "fr9o5/": [
+    {
+      "type": 0,
+      "value": "Управление расписанием и событиями"
+    }
+  ],
+  "gCuwNK": [
+    {
+      "type": 0,
+      "value": "Календарь Apple"
+    }
+  ],
+  "gWmM4w": [
+    {
+      "type": 0,
+      "value": "Повторить подключение"
+    }
+  ],
+  "h06DSL": [
+    {
+      "type": 2,
+      "value": "completed",
+      "style": null
+    },
+    {
+      "type": 0,
+      "value": " из "
+    },
+    {
+      "type": 6,
+      "value": "total",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " блок данных"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " блоков данных"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
+  "hD8pmX": [
+    {
+      "type": 0,
+      "value": "Чтение почты и подготовка ответов"
+    }
+  ],
+  "hLnQdZ": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 5,
+          "value": "phase",
+          "options": {
+            "request": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Создание"
+                }
+              ]
+            },
+            "failure": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Не удалось создать"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Создано"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " события Календаря Apple"
+    }
+  ],
+  "hjYGG8": [
+    {
+      "type": 5,
+      "value": "phase",
+      "options": {
+        "request": {
+          "value": [
+            {
+              "type": 8,
+              "value": "highlighted",
+              "children": [
+                {
+                  "type": 0,
+                  "value": "Подключение"
+                }
+              ]
+            },
+            {
+              "type": 0,
+              "value": " к Календарю Apple"
+            }
+          ]
+        },
+        "failure": {
+          "value": [
+            {
+              "type": 8,
+              "value": "highlighted",
+              "children": [
+                {
+                  "type": 0,
+                  "value": "Не удалось подключиться"
+                }
+              ]
+            },
+            {
+              "type": 0,
+              "value": " к Календарю Apple"
+            }
+          ]
+        },
+        "skipped": {
+          "value": [
+            {
+              "type": 8,
+              "value": "highlighted",
+              "children": [
+                {
+                  "type": 0,
+                  "value": "Подключение к Календарю Apple не установлено"
+                }
+              ]
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 8,
+              "value": "highlighted",
+              "children": [
+                {
+                  "type": 0,
+                  "value": "Подключено"
+                }
+              ]
+            },
+            {
+              "type": 0,
+              "value": " к Календарю Apple"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "htoGrK": [
+    {
+      "type": 0,
+      "value": "Новый QR-код"
+    }
+  ],
+  "iFRlrZ": [
+    {
+      "type": 0,
+      "value": "Срок действия запроса на вход истёк."
+    }
+  ],
+  "ihncNf": [
+    {
+      "type": 0,
+      "value": "Доступ к календарям iCloud, Google и других аккаунтов, настроенных на этом Mac."
+    }
+  ],
+  "iuY8kx": [
+    {
+      "type": 0,
+      "value": "Что-то пошло не так."
+    }
+  ],
+  "ivBtoP": [
+    {
+      "type": 5,
+      "value": "operation",
+      "options": {
+        "deleteEvent": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Будет удалён только этот повтор."
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "Будет изменён только этот повтор."
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "j03s76": [
+    {
+      "type": 0,
+      "value": "Упорядочивание сообщений, изменение меток и перемещение писем в корзину."
+    }
+  ],
+  "jgvTFL": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 5,
+          "value": "phase",
+          "options": {
+            "request": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Получение списка"
+                }
+              ]
+            },
+            "failure": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Не удалось получить список"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Получен список"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " аккаунтов «Напоминаний» Apple"
+    }
+  ],
+  "jwU1Zp": [
+    {
+      "type": 0,
+      "value": "Для облачных приложений войди в аккаунт LM Studio. Локальные подключения не требуют входа."
+    }
+  ],
+  "k1g0dV": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 0,
+          "value": "Пропущено"
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "command"
+    },
+    {
+      "type": 8,
+      "value": "outcome",
+      "children": [
+        {
+          "type": 0,
+          "value": " — Требуется явное подтверждение"
+        }
+      ]
+    }
+  ],
+  "k60sE6": [
+    {
+      "type": 0,
+      "value": "Не удалось показать файлы модели"
+    }
+  ],
+  "kTJdky": [
+    {
+      "type": 0,
+      "value": "Озвучивать сообщения ассистента."
+    }
+  ],
+  "l+eV/X": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 0,
+          "value": "Загрузка"
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " вложения"
+    }
+  ],
+  "lW52NO": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 5,
+          "value": "phase",
+          "options": {
+            "request": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Удаление"
+                }
+              ]
+            },
+            "failure": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Не удалось удалить"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Удалено"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " напоминания в «Напоминаниях» Apple"
+    }
+  ],
+  "lcKCUh": [
+    {
+      "type": 1,
+      "value": "name"
+    },
+    {
+      "type": 0,
+      "value": " · "
+    },
+    {
+      "type": 1,
+      "value": "source"
+    }
+  ],
+  "ll9IS9": [
+    {
+      "type": 0,
+      "value": "Цвет: "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    }
+  ],
+  "mDzdhU": [
+    {
+      "type": 0,
+      "value": "Месяцы года: "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    }
+  ],
+  "mLrh+0": [
+    {
+      "type": 0,
+      "value": "Без срока"
+    }
+  ],
+  "mRazeI": [
+    {
+      "type": 1,
+      "value": "modelLabel"
+    },
+    {
+      "type": 0,
+      "value": " · "
+    },
+    {
+      "type": 1,
+      "value": "deviceName"
+    }
+  ],
+  "mXYSXI": [
+    {
+      "type": 0,
+      "value": "Закрой LM Studio, чтобы завершить обновление Bionic"
+    }
+  ],
+  "mnEmbU": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " уведомление по геопозиции"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " уведомлений по геопозиции"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
+  "msnTET": [
+    {
+      "type": 0,
+      "value": "Всё под твоим контролем"
+    }
+  ],
+  "n2BXX+": [
+    {
+      "type": 0,
+      "value": "Открыть настройки доступа к напоминаниям"
+    }
+  ],
+  "nQFjq/": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 5,
+          "value": "phase",
+          "options": {
+            "request": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Обновление"
+                }
+              ]
+            },
+            "failure": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Не удалось обновить"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Обновлено"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " напоминания в «Напоминаниях» Apple"
+    }
+  ],
+  "niLpnz": [
+    {
+      "type": 0,
+      "value": "Аккаунт: "
+    },
+    {
+      "type": 1,
+      "value": "source"
+    }
+  ],
+  "njAU72": [
+    {
+      "type": 0,
+      "value": "Французский"
+    }
+  ],
+  "nk74Tg": [
+    {
+      "type": 0,
+      "value": "Дата начала будет совпадать с новым сроком. Относительные уведомления отсчитываются от начала."
+    }
+  ],
+  "npcl4D": [
+    {
+      "type": 0,
+      "value": "Место не указано"
+    }
+  ],
+  "ny5dUh": [
+    {
+      "type": 0,
+      "value": "Черновик сообщения "
+    },
+    {
+      "type": 1,
+      "value": "number"
+    }
+  ],
+  "o+w+nZ": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 5,
+          "value": "phase",
+          "options": {
+            "request": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Удаление"
+                }
+              ]
+            },
+            "failure": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Не удалось удалить"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Удалено"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " события Календаря Apple"
+    }
+  ],
+  "oCRQ+q": [
+    {
+      "type": 0,
+      "value": "Добавить аккаунт для "
+    },
+    {
+      "type": 1,
+      "value": "service"
+    }
+  ],
+  "oP17qU": [
+    {
+      "type": 0,
+      "value": "Используй iCloud и другие списки напоминаний, синхронизированные с этим Mac"
+    }
+  ],
+  "oZaCWk": [
+    {
+      "type": 0,
+      "value": "Сбор данных сессии…"
+    }
+  ],
+  "oqxvDY": [
+    {
+      "type": 2,
+      "value": "count",
+      "style": null
+    },
+    {
+      "type": 0,
+      "value": " активных"
+    }
+  ],
+  "pK0lxs": [
+    {
+      "type": 0,
+      "value": "Используй iCloud, Google и другие календари, синхронизированные с этим Mac"
+    }
+  ],
+  "pMr3ts": [
+    {
+      "type": 0,
+      "value": "Имя: "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    }
+  ],
+  "pQcJyH": [
+    {
+      "type": 0,
+      "value": "Без повторения"
+    }
+  ],
+  "pWN+nP": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 0,
+          "value": "Выполнить"
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "command"
+    },
+    {
+      "type": 8,
+      "value": "outcome",
+      "children": [
+        {
+          "type": 0,
+          "value": " — Требуется рабочая папка"
+        }
+      ]
+    }
+  ],
+  "pcIV98": [
+    {
+      "type": 0,
+      "value": "Будут удалены список и все напоминания в нём, включая выполненные."
+    }
+  ],
+  "qA7Ha6": [
+    {
+      "type": 0,
+      "value": "Всегда разрешать изменение и удаление списков и напоминаний через это подключение «Напоминаний» Apple в текущей сессии"
+    }
+  ],
+  "qDJxd7": [
+    {
+      "type": 0,
+      "value": "Код не совпал. Попробуй снова."
+    }
+  ],
+  "qh4LLO": [
+    {
+      "type": 0,
+      "value": "Скорость воспроизведения"
+    }
+  ],
+  "qu5tUr": [
+    {
+      "type": 0,
+      "value": "Код с твоего устройства"
+    }
+  ],
+  "r/WxzN": [
+    {
+      "type": 0,
+      "value": "Для «Напоминаний» Apple нужен Mac с процессором Apple silicon и macOS 14 или новее."
+    }
+  ],
+  "r7nhPJ": [
+    {
+      "type": 8,
+      "value": "strong",
+      "children": [
+        {
+          "type": 0,
+          "value": "Отсканируй QR-код"
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " камерой iPhone или iPad либо нажми «Войти по QR-коду» в настройках Bionic для iOS."
+    }
+  ],
+  "rywXZW": [
+    {
+      "type": 0,
+      "value": "Подключение облачных приложений использует OAuth-авторизацию их поставщиков через сервер LM Studio. Аккаунт LM Studio позволяет определить, кто запрашивает авторизацию, и предотвратить злоупотребления общими OAuth-приложениями. Локальные подключения не используют этот способ и не требуют входа."
+    }
+  ],
+  "sQR35w": [
+    {
+      "type": 1,
+      "value": "modelName"
+    },
+    {
+      "type": 0,
+      "value": " · "
+    },
+    {
+      "type": 1,
+      "value": "deviceName"
+    }
+  ],
+  "sZ2W/E": [
+    {
+      "type": 0,
+      "value": "Разрешить Bionic "
+    },
+    {
+      "type": 5,
+      "value": "operation",
+      "options": {
+        "createReminder": {
+          "value": [
+            {
+              "type": 0,
+              "value": "создать напоминание"
+            }
+          ]
+        },
+        "updateReminder": {
+          "value": [
+            {
+              "type": 0,
+              "value": "изменить это напоминание"
+            }
+          ]
+        },
+        "deleteReminder": {
+          "value": [
+            {
+              "type": 0,
+              "value": "удалить это напоминание"
+            }
+          ]
+        },
+        "createList": {
+          "value": [
+            {
+              "type": 0,
+              "value": "создать список напоминаний"
+            }
+          ]
+        },
+        "updateList": {
+          "value": [
+            {
+              "type": 0,
+              "value": "изменить этот список напоминаний"
+            }
+          ]
+        },
+        "deleteList": {
+          "value": [
+            {
+              "type": 0,
+              "value": "удалить этот список и все напоминания в нём"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 0,
+              "value": "читать аккаунты, списки и напоминания"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": 0,
+      "value": " в "
+    },
+    {
+      "type": 1,
+      "value": "account"
+    },
+    {
+      "type": 0,
+      "value": "?"
+    }
+  ],
+  "siBhDx": [
+    {
+      "type": 0,
+      "value": "Вход на устройстве выполнен"
+    }
+  ],
+  "t4KJaZ": [
+    {
+      "type": 0,
+      "value": "Нет заметок"
+    }
+  ],
+  "tJkRnp": [
+    {
+      "type": 0,
+      "value": "Разреши «Bionic Desktop Control» читать и изменять напоминания на этом Mac."
+    }
+  ],
+  "tfrN4E": [
+    {
+      "type": 0,
+      "value": "Скрывать от агента до упоминания"
+    }
+  ],
+  "u7BGRJ": [
+    {
+      "type": 0,
+      "value": "Название для "
+    },
+    {
+      "type": 1,
+      "value": "accountName"
+    }
+  ],
+  "urOX4n": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 0,
+          "value": "Выполнено"
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " "
+    },
+    {
+      "type": 1,
+      "value": "command"
+    },
+    {
+      "type": 8,
+      "value": "outcome",
+      "children": [
+        {
+          "type": 0,
+          "value": " — Время ожидания истекло"
+        }
+      ]
+    }
+  ],
+  "v+wh8d": [
+    {
+      "type": 0,
+      "value": "Не удалось изменить запрос в очереди"
+    }
+  ],
+  "v5nW5b": [
+    {
+      "type": 0,
+      "value": "Переместить в: "
+    },
+    {
+      "type": 1,
+      "value": "destination"
+    }
+  ],
+  "vJ1cyC": [
+    {
+      "type": 8,
+      "value": "highlighted",
+      "children": [
+        {
+          "type": 5,
+          "value": "phase",
+          "options": {
+            "request": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Удаление"
+                }
+              ]
+            },
+            "failure": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Не удалось удалить"
+                }
+              ]
+            },
+            "other": {
+              "value": [
+                {
+                  "type": 0,
+                  "value": "Удалено"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": 0,
+      "value": " списка в «Напоминаниях» Apple"
+    }
+  ],
+  "vxqjz3": [
+    {
+      "type": 0,
+      "value": "Экспорт сессии…"
+    }
+  ],
+  "wDQiFx": [
+    {
+      "type": 6,
+      "value": "count",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " вложение было"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " вложений было"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    },
+    {
+      "type": 0,
+      "value": " пропущено: превышен допустимый объём или данные недоступны."
+    }
+  ],
+  "xAXkUZ": [
+    {
+      "type": 0,
+      "value": "Всегда разрешать изменение и удаление событий через это подключение Календаря Apple в текущей сессии"
+    }
+  ],
+  "xs2pxp": [
+    {
+      "type": 0,
+      "value": "Не удалось удалить это поле сообщения"
+    }
+  ],
+  "y6fFvE": [
+    {
+      "type": 0,
+      "value": "Язык текста"
+    }
+  ],
+  "yOBRxY": [
+    {
+      "type": 0,
+      "value": "Помогает агенту понять, когда использовать этот MCP."
+    }
+  ],
+  "ylDCcM": [
+    {
+      "type": 0,
+      "value": "Окончание: "
+    },
+    {
+      "type": 1,
+      "value": "value"
+    }
+  ],
+  "zpxQes": [
+    {
+      "type": 2,
+      "value": "completed",
+      "style": null
+    },
+    {
+      "type": 0,
+      "value": " из "
+    },
+    {
+      "type": 6,
+      "value": "total",
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " файл"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 7
+            },
+            {
+              "type": 0,
+              "value": " файлов"
+            }
+          ]
+        }
+      },
+      "offset": 0,
+      "pluralType": "cardinal"
+    }
+  ],
+  "zs4oyV": [
+    {
+      "type": 0,
+      "value": "Изменение и удаление событий"
+    }
+  ]
+}

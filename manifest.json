@@ -1,0 +1,54 @@
+{
+  "version": "1.2.0+2",
+  "upstream": "https://github.com/lmstudio-ai/lmstudio-bug-tracker/issues/2507",
+  "files": {
+    "bionic-messages.ru.json": {
+      "url": "https://gist.githubusercontent.com/glory7sa/b9e43eaa3c2c12f612a292cc3b100a6d/raw/544070b8f4d2ac4bac03a8e200b5e2beba33b7cc/bionic-messages.ru.json",
+      "sha256": "005f128534ad74a69cc4ae0838d8a78aa575ef4e2b49be8e471854edd1a6187b"
+    },
+    "lmstudio-ru-chat.json": {
+      "url": "https://gist.githubusercontent.com/glory7sa/b9e43eaa3c2c12f612a292cc3b100a6d/raw/41f23c6f2c16628dca04e9108d07c41c85d6408a/lmstudio-ru-chat.json",
+      "sha256": "1d6bdca7df3b156180f4a500e6692b762aeafac82693a9e5b0a207034d0b4cf6"
+    },
+    "lmstudio-ru-config.json": {
+      "url": "https://gist.githubusercontent.com/glory7sa/b9e43eaa3c2c12f612a292cc3b100a6d/raw/87c9a8f481ed13d9231e2e8bb25c8baa8cb16da2/lmstudio-ru-config.json",
+      "sha256": "81aba4f9377657bcafec279863ba7b7e374b6f4744bf8f4f51cd627a165930d3"
+    },
+    "lmstudio-ru-developer.json": {
+      "url": "https://gist.githubusercontent.com/glory7sa/b9e43eaa3c2c12f612a292cc3b100a6d/raw/d87cf5f579154d22b088c1978d81e255618b99a4/lmstudio-ru-developer.json",
+      "sha256": "24ca00c23ea90ea09fb85ba1068890342f8c2c8a08a7ff68d7a829530ec6ea7b"
+    },
+    "lmstudio-ru-discover.json": {
+      "url": "https://gist.githubusercontent.com/glory7sa/b9e43eaa3c2c12f612a292cc3b100a6d/raw/c233a72e59d7537544f816d8a37ecf48b103f434/lmstudio-ru-discover.json",
+      "sha256": "cb731b4a8a59ca97486db4d027c043b493d8a737986ba038f8f603b88d4a13c0"
+    },
+    "lmstudio-ru-download.json": {
+      "url": "https://gist.githubusercontent.com/glory7sa/b9e43eaa3c2c12f612a292cc3b100a6d/raw/dc09cff11cc5af2c47a72c43466f9f487ab02ae7/lmstudio-ru-download.json",
+      "sha256": "d66fae5ec796a55ea9d8ac1c184201fd13afa9f6299a85c328ed505c0939e76d"
+    },
+    "lmstudio-ru-models.json": {
+      "url": "https://gist.githubusercontent.com/glory7sa/b9e43eaa3c2c12f612a292cc3b100a6d/raw/63703ea7d38241b28cb0b0700228a993c66cbbf7/lmstudio-ru-models.json",
+      "sha256": "0fbbdb778ba4741b20ce9c7af905205855a5c2f15f9cc4df3ab3d5762eb9bf1b"
+    },
+    "lmstudio-ru-onboarding.json": {
+      "url": "https://gist.githubusercontent.com/glory7sa/b9e43eaa3c2c12f612a292cc3b100a6d/raw/a1df8c69498b496c6c6ee8459f9cece9af16babd/lmstudio-ru-onboarding.json",
+      "sha256": "1e77f21d7e2a1596eb6eb91481b86c74fac16a7542b811b75bd91489211c9eff"
+    },
+    "lmstudio-ru-settings.json": {
+      "url": "https://gist.githubusercontent.com/glory7sa/b9e43eaa3c2c12f612a292cc3b100a6d/raw/f1e379e865c70fe4c56ccdf6e3d0317d6f72abc8/lmstudio-ru-settings.json",
+      "sha256": "42362f60b18e0132d9ae79b63e2669f43b70b0a99cf627e1b37e779623e0a9af"
+    },
+    "lmstudio-ru-shared.json": {
+      "url": "https://gist.githubusercontent.com/glory7sa/b9e43eaa3c2c12f612a292cc3b100a6d/raw/db570209ff9363f194a4c3095c98b46bf54f7eef/lmstudio-ru-shared.json",
+      "sha256": "4eb3dcd92644542f10e34008b5562a12b80dfd4f899e7ad54f9bfd06127155a3"
+    },
+    "lmstudio-ru-sidebar.json": {
+      "url": "https://gist.githubusercontent.com/glory7sa/b9e43eaa3c2c12f612a292cc3b100a6d/raw/3f0fdc7373bbe7840bf08bdfd3ca23cbe27f244c/lmstudio-ru-sidebar.json",
+      "sha256": "66442aa86a8f4a65ed5168a1820dc6c8bff74a556fc342ea9541b0621f398ab6"
+    }
+  },
+  "originalHashes": {
+    "main_window.js": "400560443cef6043df49cddb25f151c4d61a336bd1e620470cdd5de8b0090a21",
+    "project_launcher.js": "23f01946a89959f770e17b6ebaeb8211f9f292f81f9b79daa3ee232ff63accf8"
+  }
+}
