@@ -75,6 +75,9 @@ function patch(source, data, additions, name) {
   source = once(source,
     /locale:e,messages:t\.bionicMessagesByLocale\.get\(e\)\?\?[a-z]\.default/g,
     `locale:"ru",messages:${json(translated)}`, 'Bionic Intl configuration');
+  source = once(source,
+    /locale:t,messages:([a-z])\.bionicMessagesByLocale\.get\(t\)\?\?[a-z]\.default/g,
+    `locale:"ru",messages:${json(translated)}`, 'React BionicIntlProvider configuration');
   if (name === 'main_window.js') {
     source = once(source, /init\(\{lng:"en",defaultNS:"sidebar",fallbackLng:"en",resources:/g,
       'init({lng:"ru",defaultNS:"sidebar",fallbackLng:"en",resources:', 'Legacy language');
@@ -86,7 +89,7 @@ function patch(source, data, additions, name) {
     source = once(source, /ru:([a-z])\.RussianStrings,/g,
       (_, variable) => `ru:Object.assign({},${variable}.RussianStrings,${json(namespaces)}),`, 'Legacy messages');
   }
-  return '/* BIONIC_RUSSIAN_PATCH_1_2_0 */\n' + source;
+  return '/* BIONIC_RUSSIAN_PATCH_1_2_0_R2 */\n' + source;
 }
 async function main() {
   const version = readJson(path.join(root, 'package.json')).version;
@@ -103,10 +106,18 @@ async function main() {
     return;
   }
   const sources = Object.fromEntries(files.map(name => [name, fs.readFileSync(path.join(renderer, name), 'utf8')]));
-  if (files.every(name => sources[name].startsWith('/* BIONIC_RUSSIAN_PATCH_1_2_0 */'))) {
+  if (files.every(name => sources[name].startsWith('/* BIONIC_RUSSIAN_PATCH_1_2_0_R2 */'))) {
     const record = readJson(path.join(backup, 'backup.json'));
     if (!files.every(name => hash(Buffer.from(sources[name])) === record.patched[name])) throw Error('Patched app files were modified.');
     console.log('Russian patch is already installed.'); return;
+  }
+  if (files.every(name => sources[name].startsWith('/* BIONIC_RUSSIAN_PATCH_1_2_0 */'))) {
+    const record = readJson(path.join(backup, 'backup.json'));
+    for (const name of files) {
+      if (hash(Buffer.from(sources[name])) !== record.patched[name]) throw Error(`Old patched file modified: ${name}`);
+      sources[name] = fs.readFileSync(path.join(backup, name), 'utf8');
+    }
+    console.log('Upgrading Russian patch to revision 2 from verified original backups.');
   }
   for (const name of files) if (hash(Buffer.from(sources[name])) !== manifest.originalHashes[name]) throw Error(`Unexpected original file: ${name}. Refusing to patch this build.`);
   const data = await loadTranslations();
@@ -126,7 +137,7 @@ async function main() {
     for (const name of files) {
       const destination = path.join(backup, name);
       if (fs.existsSync(destination) && hash(fs.readFileSync(destination)) !== manifest.originalHashes[name]) throw Error(`Unexpected backup: ${name}`);
-      if (!fs.existsSync(destination)) fs.copyFileSync(path.join(renderer, name), destination);
+      if (!fs.existsSync(destination)) fs.writeFileSync(destination, sources[name], 'utf8');
     }
     fs.writeFileSync(path.join(backup, 'backup.json'), json({version, patched}), 'utf8');
     try {
