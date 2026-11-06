@@ -1,0 +1,11 @@
+{
+  "name": "bionic-russian",
+  "version": "1.2.0-r3",
+  "private": true,
+  "description": "Russian UI patch for Bionic 1.2.0+2",
+  "scripts": { "test": "node tools/verify.cjs" },
+  "devDependencies": {
+    "@formatjs/icu-messageformat-parser": "2.11.4",
+    "intl-messageformat": "10.7.18"
+  }
+}

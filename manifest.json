@@ -49,6 +49,13 @@
   },
   "originalHashes": {
     "main_window.js": "400560443cef6043df49cddb25f151c4d61a336bd1e620470cdd5de8b0090a21",
-    "project_launcher.js": "23f01946a89959f770e17b6ebaeb8211f9f292f81f9b79daa3ee232ff63accf8"
+    "project_launcher.js": "23f01946a89959f770e17b6ebaeb8211f9f292f81f9b79daa3ee232ff63accf8",
+    "mini_window.js": "b2fb2c5d53bace839e472feec8ff33b16d7e0f5df197e06f34baa986d7c5ab01",
+    "ootb_onboarding.js": "4456b59d10d4c9a148db2ffcfb5f133670d0b54a75d141fac08cfe3fff9d64a0"
+  },
+  "revision": 3,
+  "localHashes": {
+    "additions-1.2.0.json": "94ad9e5d2a6442971c64bba7a5300de00410ee9100c90b71b332325caef38915",
+    "fixes-r3.json": "2e29bc4de388a41b010e94528a19b6b3799b96055903169c51498db0170f67aa"
   }
 }
